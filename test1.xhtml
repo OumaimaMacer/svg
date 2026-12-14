@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <title>SVG</title>
+    </head>
+    <body>
+        <h1>Démo SVG</h1>
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" 
+            xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" >
+            <symbol id="logo">
+            <rect width="200" height="100" x="100" y="100" stroke="blue" stroke-width="2" fill="orange"></rect>
+            <circle r="30" cx="100" cy="100" fill="green" stroke="black" stroke-width="2"
+                fill-opacity="0.5"></circle>
+            <text x="140" y="160" font-size="25" stroke="blue" fill="white" >
+                ENSET BDCC
+            </text>
+            </symbol>
+            
+            <use xlink:href="#logo" x="0" y="0"></use>
+            <use xlink:href="#logo" x="200" y="100">
+                <animateTransform attributeName="transform"
+                    type="rotate"
+                    dur="2s"
+                    from="0,300,200"
+                    to="360,300,200"
+                    repeatCount="indefinite">
+                </animateTransform>
+                <animateTransform
+                    attributeName="transform"
+                    type="scale"
+                    dur="2s"
+                    values="1;0;1"
+                    repeatCount="indefinite"
+                    additive="sum">
+                </animateTransform>
+            </use>
+        </svg>
+    </body>
+</html>
