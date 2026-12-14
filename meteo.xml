@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE meteo SYSTEM "meteo.dtd">
+<meteo>
+    <mesure date="2026-12-14">
+        <ville nom="casa" temperature="22"/>
+        <ville nom="marrakech" temperature="33"/>
+        <ville nom="rabat" temperature="12"/>
+        <ville nom="settat" temperature="35"/>
+        <ville nom="tanger" temperature="23"/>
+        <ville nom="el jadida" temperature="25"/>
+        <ville nom="laayoune" temperature="40"/>
+        <ville nom="ouarzazate" temperature="40"/>
+        <ville nom="oujda" temperature="38"/>
+        <ville nom="dakhla" temperature="30"/>
+    </mesure>
+    <mesure date="2026-12-15">
+        <ville nom="casa" temperature="18"/>
+        <ville nom="marrakech" temperature="23"/>
+        <ville nom="rabat" temperature="20"/>
+        <ville nom="settat" temperature="23"/>
+        <ville nom="tanger" temperature="25"/>
+        <ville nom="el jadida" temperature="22"/>
+        <ville nom="laayoune" temperature="28"/>
+        <ville nom="ouarzazate" temperature="25"/>
+        <ville nom="oujda" temperature="20"/>
+        <ville nom="dakhla" temperature="17"/>
+    </mesure>
+</meteo>
