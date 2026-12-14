@@ -1,9 +1,13 @@
+
 # SVG TP - Meteo
 ## TP3 Overview
 This Practice explores XML, xml shema, SVG, DTD and xsl files conception and configuration
 
 ## Meteo XML Schema
 ![this is the XML schema](https://github.com/OumaimaMacer/svg/blob/0ac6f7014c2274c017777c9106bf247f2a920313/meteo-xml-schema.png)
+
+## Meteo XML transformation with XSLT (XHTML rendering)
+![this is Xhtml meteo table results](https://github.com/OumaimaMacer/svg/blob/7714126fcb08e30a0ce37f6a26dcbec34c300b10/meteo-html-table.png)
 
 ## Technologies & Tools
 - XML – Data structure
