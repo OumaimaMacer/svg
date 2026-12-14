@@ -9,6 +9,9 @@ This Practice explores XML, xml shema, SVG, DTD and xsl files conception and con
 ## Meteo XML transformation with XSLT (XHTML rendering)
 ![this is Xhtml meteo table results](https://github.com/OumaimaMacer/svg/blob/7714126fcb08e30a0ce37f6a26dcbec34c300b10/meteo-html-table.png)
 
+## Meteo Results
+![this is Meteo Results](https://github.com/OumaimaMacer/svg/blob/742f1e4abb774f4a618f76d884f52d002e3ae9c4/svg-meteo.gif)
+
 ## Technologies & Tools
 - XML – Data structure
 - DTD – Document validation
